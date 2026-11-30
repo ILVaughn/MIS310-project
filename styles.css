@@ -45,18 +45,18 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
 .BuildGuide_Grid {
     display: grid;
-    grid-template-columns: repeat(minmax(0,1fr));
-    max-width: 1150px;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    max-width: 1500px;
     grid-template-rows: auto;
     background-color: #AEB7C4;
-    gap: 24px;
-    margin: 20px auto;
+    gap: 16px;
+    margin: 16px auto;
     padding: 0px;
     box-sizing: border-box;
 
 }
 
-.BuildGuide_Section_1 {
+/* .BuildGuide_Section_1 {
     grid-column: 1/-1;
     grid-row: 1;
 }
@@ -70,7 +70,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
     height: auto;
 }*/
 
-.BuildGuide_Section_2 {
+/* .BuildGuide_Section_2 {
    grid-column: 1/-1;
    grid-row: 2;
 
@@ -88,8 +88,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
 .BuildGuide_Section_5{
     grid-column: 1/-1;
-    grid-row: 5;
-}
+} */
 
 /*.BuildGuide_Image2 {
     grid-column: 1;
@@ -98,7 +97,22 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
     max-width: 600px;
     max-height: 480px;
     height: auto;
-}*/
+}*/ */
+
+.BuildGuide_Section_1,
+.BuildGuide_Section_2,
+.BuildGuide_Section_3,
+.BuildGuide_Section_4, {
+    grid-column: auto;
+    grid-row: auto;
+    min-width: 0;
+    padding: 16px;
+}
+
+
+.BuildGuide_Section_5 {
+    grid-column: 1/-1;
+}
 
 .BuildGuide_Section_1 {
     color:#381112;
@@ -406,6 +420,28 @@ ul li{
     padding-bottom: 32px;
 }
 
+.about_page_list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 12px; margin-bottom: 0px; margin-left: 12px; margin-right: 12px;
+    background-color: transparent;
+    list-style: none;
+}
+
+.about_page_list li {
+    margin: 0;
+    padding: 10px;
+    background-color: #fffae4;
+    border-left: 4px solid #b97e26;
+    line-height: 1.3;
+}
+
+@media (max-width: 700px) {
+    .about_page_list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
 
 .home_header_1{
     color: #062B44;
@@ -616,17 +652,30 @@ ul li{
     grid-template-columns: repeat(2, mixmax(0, 1fr));
     gap: 18px;
 }
+.software_list > h1 {
+    grid-column: 1 / -1;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 5px; margin-right: 5px;
+}
 
 .software_item h2 {
     font-size: 22px;
     margin-top: 0;
     margin-bottom: 0;
     margin-left: 8px;
-    margin-bottom: 0;
+    margin-right: 8px;
 }
+
+.software_item p {
+    margin-top: 5px;
+    margin-bottom: 0;
+    margin-left: 12px; margin-bottom: 12px;
+}
+
 .software_resources {
     display: none;
-    margin: 12px 0 20px;
+    margin: 12px 0 0px;
     padding: 12px;
     border-left: 3px solid #b97e26;
 }
@@ -665,7 +714,7 @@ ul li{
     text-decoration: none;
 
 .software_resources li a:hover, 
-.software_resources li a :focus-visible {
+.software_resources li a:focus-visible {
     color: #fffae4;
     background-color: #14223d;
     border: #4F6464;
@@ -703,7 +752,7 @@ ul li{
 }
 
 .Video_Dropdown_Button {
-    padding: 10px 14px;
+    padding: 8px 12px;
     border: 3px solid #8fbec0;
     border-radius: 8px;
     background-color: #305975;
