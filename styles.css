@@ -46,7 +46,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 .BuildGuide_Grid {
     display: grid;
     grid-template-columns: minmax(0,1fr);
-    max-width: 1200px;
+    max-width: 1000px;
     background-color: #AEB7C4;
     gap: 14px;
     margin: 16px auto;
@@ -55,38 +55,14 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
 }
 
-.BuildGuide_Section_1 {
-    grid-column: 1/-1;
-    grid-row: 1;
-} 
-
-
-.BuildGuide_Section_2 {
-   grid-column: 1/-1;
-   grid-row: 2;
-}
-
-.BuildGuide_Section_3{
-    grid-column: 1/-1;
-    grid-row: 3;
-}
-
-.BuildGuide_Section_4{
-    grid-column: 1/-1;
-    grid-row: 4;
-}
-
-.BuildGuide_Section_5{
-    grid-column: 1/-1;
-}
-
-
 .BuildGuide_Section_1,
 .BuildGuide_Section_2,
 .BuildGuide_Section_3,
 .BuildGuide_Section_4,
 .BuildGuide_Section_5,
 .BuildGuide_Section_6 {
+    grid-column: 1;
+    grid-row: auto;
     min-width: 0;
     margin: 0;
     padding: 16px 20px;
