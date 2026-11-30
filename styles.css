@@ -13,10 +13,11 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
 .Backdrop {
     flex: 1;
+    width: 95%;
     background-color: #fffae4;
     border: 3px solid #b97e26;
-    margin: 32px auto;
-    max-width: 1200px;
+    margin: 24px auto;
+    max-width: 1500px;
     padding: 15px;
     box-sizing: border-box;
 
@@ -24,7 +25,8 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
 @media (max-width: 500px) {
     .Backdrop {
-        margin: 20px;
+        width: calc(100% - 20px);
+        margin: 10px auto;
         padding: 10px;
     
     }
@@ -601,9 +603,27 @@ ul li{
 /*=============================================================================*/
 
 .software_item {
-    margin-bottom: 24px;
+    min-width: 0;
+    margin-bottom: 0;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: #fffae4;
+    border: 2px solid #b97e26;
+    border-radius: 5px;
+}
+.software_list {
+    display: grid;
+    grid-template-columns: repeat(2, mixmax(0, 1fr));
+    gap: 18px;
 }
 
+.software_item h2 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 8px;
+    margin-bottom: 0;
+}
 .software_resources {
     display: none;
     margin: 12px 0 20px;
@@ -613,11 +633,11 @@ ul li{
 
 .software_resources.visible {
     display: block;
-    margin-top: 15px;
-    margin-bottom: 15px;
-    margin-left: 35px;
-    margin-right: 35px;
-    padding: 18px;
+    margin-top: 12px;
+    margin-bottom: 0px;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 14px;
     box-sizing: border-box;
     border: 2px solid #b97e26;
     background: #AEB7C4;
@@ -627,7 +647,7 @@ ul li{
 .software_resources ul{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 12px; padding: 0px; margin: 0px; 
+    gap: 8px; padding: 0px; margin: 0px; 
     list-style: none;
     background-color: transparent;
 }
@@ -644,8 +664,8 @@ ul li{
     font-weight: 500;
     text-decoration: none;
 
-.software_resources li a: :hover,
-.software_resources li a: :focus-visible {
+.software_resources li a:hover, 
+.software_resources li a :focus-visible {
     color: #fffae4;
     background-color: #14223d;
     border: #4F6464;
@@ -656,11 +676,11 @@ ul li{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     grid-template-rows: auto;
-    gap: 18px;
-    margin-top: 15px;
-    margin-bottom: 15px;
-    margin-left: 5px;
-    margin-right: 5px;
+    gap: 12px;
+    margin-top: 12px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
     padding: 12px;
     background-color: #e4d6c2;
     box-sizing: border-box;
@@ -677,7 +697,7 @@ ul li{
     cursor: pointer;
 }
 
-.resource_toggle:hover,
+.resource_toggle:hover, 
 .resource_toggle[aria-expanded="true"] {
     background-color: #b97e26;
 }
@@ -707,8 +727,13 @@ ul li{
 }
 
 @media (max-width: 700px) {
+
+    .software_list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
     .Video_Collection {
-        grid-template-columns: minmax(0, 1fr;);
+        grid-template-columns: minmax(0, 1fr);
         padding: 8px;
     }
 }
