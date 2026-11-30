@@ -13,13 +13,14 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
 .Backdrop {
     flex: 1;
-    width: 95%;
+    width: 90%;
     background-color: #fffae4;
     border: 3px solid #b97e26;
     margin: 24px auto;
     max-width: 1500px;
     padding: 15px;
     box-sizing: border-box;
+    border-radius: 3px;
 
 }
 
@@ -46,7 +47,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 .BuildGuide_Grid {
     display: grid;
     grid-template-columns: minmax(0,1fr);
-    max-width: 1000px;
+    max-width: 1350px;
     background-color: #AEB7C4;
     gap: 14px;
     margin: 16px auto;
@@ -67,6 +68,8 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
     margin: 0;
     padding: 16px 20px;
     box-sizing: border-box;
+    border: 2px #4F6464;
+    border-radius: 3px;
 }
 
 .BuildGuide_Section_1 {
@@ -614,15 +617,16 @@ ul li{
     margin-bottom: 0;
     padding: 15px;
     box-sizing: border-box;
-    background-color: #fffae4;
+    background-color: #e9dbc1;
     border: 2px solid #b97e26;
     border-radius: 5px;
 }
 
-.software_item_altcolor {
+.software_item .software_item_altcolor {
     background-color: #cbeef3;
+    border: 2px solid #51758a;
+    border-radius: 5px
 }
-
 
 
 .software_list {
