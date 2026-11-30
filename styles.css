@@ -102,7 +102,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 .BuildGuide_Section_1,
 .BuildGuide_Section_2,
 .BuildGuide_Section_3,
-.BuildGuide_Section_4, {
+.BuildGuide_Section_4 {
     grid-column: auto;
     grid-row: auto;
     min-width: 0;
@@ -647,6 +647,11 @@ ul li{
     border: 2px solid #b97e26;
     border-radius: 5px;
 }
+
+
+
+
+
 .software_list {
     display: grid;
     grid-template-columns: repeat(2, mixmax(0, 1fr));
