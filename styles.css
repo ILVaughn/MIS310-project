@@ -149,7 +149,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
     margin: 12px 0 20px;
     padding: 0px;
     gap: 12px;
-    background-color: #e4fffe;
+    background-color: transparent;
 }
 
 .BuildGuide_Grid .BuildGuide_ul li {
@@ -213,19 +213,19 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
 
 .BuildGuide_Grid h1 {
-    margin: 0 0 10px;
-    font-size: 26px;
+    margin: 0 0 20px;
+    font-size: 35px;
     text-align: left;
 
 }
 .BuildGuide_Grid h2 {
     margin: 14px 0 5px;
-    font-size: 20px;
+    font-size: 28px;
 }
 
 .BuildGuide_Grid h3 {
-    margin: 10px 0 4px;
-    font-size: 18px;
+    margin: 14px 0 12px;
+    font-size: 24px;
 }
 .BuildGuide_Grid p {
     margin: 6px 0;
@@ -566,6 +566,7 @@ ul li{
 
 .lighter_blue_backdrop h1 {
     justify-content: center;
+    text-align: center;
 }
 
 .about_nav_link{
