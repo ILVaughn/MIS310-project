@@ -69,13 +69,30 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
     grid-column: 1;
     grid-row: auto;
     min-width: 0;
-    margin: 0;
+    margin: 16px;
     padding: 16px 20px;
     box-sizing: border-box;
-    background-color: #fffae4;
-    border: 2px solid #e1d5c3;
+    border: 5px solid #96846b;
     border-radius: 8px;
 }
+
+.BuildGuide_Section_1 { 
+    background-color: #FCE3D3; 
+}
+.BuildGuide_Section_2 { 
+    background-color: #F7E5D9; 
+} 
+.BuildGuide_Section_3 { 
+    background-color: #F0E9E4; 
+}
+.BuildGuide_Section_4 { 
+    background-color: #E4EBEF; 
+}
+.BuildGuide_Section_5 { 
+    background-color: #DCEAF2; 
+} 
+
+
 
 .BuildGuide_Section_1 {
     color:#381112;
@@ -127,7 +144,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 
  .BuildGuide_Grid .BuildGuide_ul {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-rows: repeat(auto-fit, minmax(220px, 1fr));
     list-style-type: none;
     margin: 12px 0 20px;
     padding: 0px;
@@ -212,9 +229,8 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 }
 .BuildGuide_Grid p {
     margin: 6px 0;
-    max-width: 72ch;
     padding: 0;
-    font-size: 18px;
+    font-size: 22px;
     line-height: 1.6;
 }
 
