@@ -12,11 +12,17 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 }
 
 .Backdrop {
-    flex: 1;
+    flex: 0 0 auto;
     width: 90%;
     background-color: #fffae4;
     border: 3px solid #b97e26;
-    margin: 24px auto;
+    margin-top: 65px auto;
+    margin-bottom: 24px auto;
+    margin-left: 24px auto;
+    margin-right: 24px auto ;
+
+
+
     max-width: 1500px;
     padding: 15px;
     box-sizing: border-box;
@@ -47,7 +53,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
 .BuildGuide_Grid {
     display: grid;
     grid-template-columns: minmax(0,1fr);
-    max-width: 1350px;
+    max-width: 1375px;
     background-color: #AEB7C4;
     gap: 14px;
     margin: 16px auto;
@@ -243,6 +249,11 @@ h1{
     line-height: 1.5;
 }
 
+.blue_bold_pagetext {
+    text-align: center;
+
+}
+
 hr {
     width: 65%;
     height: 4px;
@@ -335,7 +346,7 @@ ul li{
     flex-direction: column;
     justify-content:center;
     align-items:center;
-    border: 2px solid #b97e26;
+    border: 2px solid #;
     gap: 20px;
     padding: 20px;
 }
