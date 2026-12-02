@@ -132,7 +132,7 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
     margin: 12px 0 20px;
     padding: 0px;
     gap: 12px;
-    background-color: transparent;
+    background-color: #e4fffe;
 }
 
 .BuildGuide_Grid .BuildGuide_ul li {
