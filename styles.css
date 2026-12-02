@@ -234,7 +234,6 @@ min-height: 100vh; /*Takes up 100% of the viewport*/
     line-height: 1.6;
 }
 
-}
 
 /*HEADINGS, TEXT, PARAGRAPGHS GENERAL PROPERTIRES**=============================================================*/
 
@@ -563,6 +562,10 @@ ul li{
     padding: 10px;
     margin: 0;
 
+}
+
+.lighter_blue_backdrop h1 {
+    justify-content: center;
 }
 
 .about_nav_link{
