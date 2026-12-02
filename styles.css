@@ -415,12 +415,22 @@ ul li{
 }
 
 .about_page_list li {
+    display: flex;
+    flex-direction: column;
     margin: 0;
     padding: 10px;
     background-color: #fffae4;
     border-left: 4px solid #b97e26;
     line-height: 1.3;
+    gap: 8px;
 }
+
+.about_page_list li h3,
+.about_page_list li p {
+    margin: 0;
+    padding: 0;
+}
+
 
 @media (max-width: 700px) {
     .about_page_list {
@@ -455,6 +465,7 @@ ul li{
     font-size: 48px;
     margin-left: 10px;
     padding: 10px;
+    border-radius: 5px;
 
 }
 .about_mission_text{
@@ -489,6 +500,8 @@ ul li{
     margin-top: 40px;
     margin-bottom: 20px;
     padding: 10px;
+    border-radius: 5px;
+
 }
 
 @media (max-width: 750px) {
@@ -498,6 +511,8 @@ ul li{
         margin-top: 20px;
         margin-bottom: 10px;
         padding: 5px;
+        border-radius: 5px;
+
     }
 
     .about_mission_statement {
