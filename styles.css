@@ -732,6 +732,7 @@ ul li{
     border-radius: 6px;
     font-weight: 500;
     text-decoration: none;
+}
 
 .software_resources li a:hover, 
 .software_resources li a:focus-visible {
@@ -740,7 +741,7 @@ ul li{
     border: #4F6464;
 }
 
-}
+
 .Video_Collection {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -843,3 +844,11 @@ ul li{
 
 }
 
+.ballcap_img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+    justify-content: center;
+}
