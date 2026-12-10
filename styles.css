@@ -817,6 +817,9 @@ ul li{
 }
 .Platform_Guide p.blue_bold {
    display: flex;
+   width: fit-content;
+    max-width: 100%;
+   box-sizing: border-box;
    align-items: center;
    gap: 8px;
    border: 1px solid #0f6464;
@@ -825,6 +828,11 @@ ul li{
    background-color: #e4fffe;
    font-family: "Franklin Gothic Medium";
    font-size: 20px;
+}
+.Platform_Guide p.blue_bold a {
+    display: inline-flex;
+    padding: 6px 10px;
+    border-radius: 6px;
 }
 
 .Platform_Guide p.blue_bold a:hover,
